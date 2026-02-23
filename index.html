@@ -1,0 +1,899 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NextLvl Protection | Paint Protection Film Brisbane QLD | PPF Specialist</title>
+  <meta name="description" content="Brisbane's premier paint protection specialists. Expert PPF installation, ceramic coating & window tinting. Protect your vehicle investment. Free quotes.">
+  <link rel="canonical" href="https://nextlvlprotection.com.au/">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"AutoBodyShop","name":"NextLvl Protection","description":"Paint Protection Film specialists in Brisbane, QLD.","url":"https://nextlvlprotection.com.au","telephone":"+61-7-XXXX-XXXX","address":{"@type":"PostalAddress","addressLocality":"Brisbane","addressRegion":"QLD","addressCountry":"AU"},"openingHours":["Mo-Fr 08:00-17:00","Sa 08:00-13:00"],"areaServed":["Brisbane","Gold Coast","Sunshine Coast","Ipswich","Logan"],"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"127"}}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=Bebas+Neue&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --void:    #05050A;
+      --dark:    #0C0C12;
+      --surface: #131320;
+      --raised:  #1A1A28;
+      --gold:    #C8A96E;
+      --gold-lt: #E2C98A;
+      --gold-dk: #5A4520;
+      --cyan:    #00C8E8;
+      --cyan-dk: #004A58;
+      --white:   #EDE9DF;
+      --dim:     #7A776E;
+      --muted:   #35353F;
+      --border:  rgba(200,169,110,.15);
+      --bsub:    rgba(255,255,255,.055);
+      --FD: 'Cormorant Garamond', serif;
+      --FS: 'Bebas Neue', sans-serif;
+      --FM: 'DM Mono', monospace;
+    }
+
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{background:var(--void);color:var(--white);font-family:var(--FD);font-weight:300;line-height:1.6;overflow-x:hidden}
+    img{max-width:100%;display:block}
+    a{color:inherit;text-decoration:none}
+
+    /* grain */
+    body::after{content:'';position:fixed;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='250' height='250'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='250' height='250' filter='url(%23n)' opacity='.05'/%3E%3C/svg%3E");pointer-events:none;z-index:9000;opacity:.22}
+
+    /* ── NAV ── */
+    nav{position:fixed;top:0;left:0;right:0;z-index:500;padding:1.3rem 3rem;display:flex;align-items:center;justify-content:space-between;transition:background .4s,border-color .4s;border-bottom:1px solid transparent}
+    nav.stuck{background:rgba(5,5,10,.97);backdrop-filter:blur(22px);border-color:var(--bsub)}
+    .nav-logo-main{font-family:var(--FS);font-size:1.35rem;letter-spacing:.18em;line-height:1}
+    .nav-logo-sub{font-family:var(--FM);font-size:.52rem;letter-spacing:.35em;text-transform:uppercase;color:var(--gold)}
+    .nav-links{display:flex;gap:2.5rem;list-style:none;align-items:center}
+    .nav-links a{font-family:var(--FM);font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;color:var(--dim);transition:color .25s}
+    .nav-links a:hover{color:var(--gold)}
+    .nav-cta{padding:.6rem 1.4rem!important;border:1px solid var(--gold)!important;color:var(--gold)!important;transition:background .25s,color .25s!important}
+    .nav-cta:hover{background:var(--gold)!important;color:var(--void)!important}
+
+    /* ── BUTTONS ── */
+    .btn-primary{font-family:var(--FM);font-size:.65rem;letter-spacing:.22em;text-transform:uppercase;padding:.95rem 2.5rem;background:var(--gold);color:var(--void);font-weight:500;transition:opacity .25s,transform .25s;display:inline-block}
+    .btn-primary:hover{opacity:.86;transform:translateY(-2px)}
+    .btn-ghost{font-family:var(--FM);font-size:.65rem;letter-spacing:.22em;text-transform:uppercase;color:var(--dim);display:inline-flex;align-items:center;gap:.75rem;transition:color .25s}
+    .btn-ghost::after{content:'→';transition:transform .25s}
+    .btn-ghost:hover{color:var(--white)}
+    .btn-ghost:hover::after{transform:translateX(5px)}
+
+    /* ── HERO ── */
+    .hero{position:relative;min-height:100vh;display:flex;align-items:center;padding:0 3rem;overflow:hidden}
+    .hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse 90% 60% at 75% 40%,rgba(0,200,232,.05) 0%,transparent 55%),radial-gradient(ellipse 70% 80% at 10% 80%,rgba(200,169,110,.07) 0%,transparent 55%),linear-gradient(155deg,#0E0E18 0%,#05050A 50%,#08060E 100%)}
+    .hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.016) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.016) 1px,transparent 1px);background-size:68px 68px;mask-image:radial-gradient(ellipse 85% 85% at 50% 50%,black 15%,transparent 100%)}
+
+    /* Car side */
+    .hero-car-wrap{position:absolute;right:-2%;top:50%;transform:translateY(-50%);width:54%;max-width:680px;opacity:0;animation:fadeUp .9s ease .7s both}
+    .hero-car-svg{width:100%;height:auto;color:var(--white)}
+
+    /* Shimmer overlay on car */
+    .car-shimmer{position:absolute;inset:0;background:linear-gradient(105deg,transparent 35%,rgba(200,169,110,.18) 48%,rgba(0,200,232,.12) 52%,transparent 65%);background-size:200% 100%;animation:shimmerSweep 4s ease-in-out infinite;pointer-events:none}
+
+    /* ghost text */
+    .hero-ghost{position:absolute;bottom:-2rem;right:-1rem;font-family:var(--FS);font-size:clamp(8rem,18vw,22rem);color:rgba(255,255,255,.01);letter-spacing:.04em;pointer-events:none;user-select:none}
+
+    .hero-left{position:relative;z-index:2;max-width:580px}
+    .hero-badge{font-family:var(--FM);font-size:.6rem;letter-spacing:.4em;text-transform:uppercase;color:var(--cyan);display:flex;align-items:center;gap:1rem;margin-bottom:1.75rem;animation:fadeUp .9s ease both}
+    .hero-badge::before{content:'';display:block;width:2.5rem;height:1px;background:var(--cyan);flex-shrink:0}
+    .hero-h1{font-family:var(--FD);font-size:clamp(3.8rem,7.5vw,8.5rem);font-weight:300;line-height:.88;letter-spacing:-.025em;margin-bottom:2rem;animation:fadeUp .9s ease .12s both}
+    .hero-h1 em{font-style:italic;color:var(--gold)}
+    .hero-h1 strong{font-weight:700;display:block}
+    .hero-sub{font-family:var(--FD);font-size:1.05rem;color:var(--dim);max-width:440px;line-height:1.9;margin-bottom:2.75rem;animation:fadeUp .9s ease .24s both}
+    .hero-actions{display:flex;gap:2rem;align-items:center;flex-wrap:wrap;animation:fadeUp .9s ease .36s both}
+
+    /* hero stats strip */
+    .hero-stats-strip{position:absolute;bottom:0;left:0;right:0;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--bsub);animation:fadeUp .9s ease .6s both}
+    .hstat{padding:1.5rem 3rem;border-right:1px solid var(--bsub)}
+    .hstat:last-child{border-right:none}
+    .hstat-num{font-family:var(--FS);font-size:2.5rem;letter-spacing:.06em;line-height:1}
+    .hstat-num sup{font-size:1.2rem;color:var(--gold)}
+    .hstat-lbl{font-family:var(--FM);font-size:.56rem;letter-spacing:.28em;text-transform:uppercase;color:var(--muted);margin-top:.2rem}
+
+    /* scroll pip */
+    .scroll-pip{position:absolute;bottom:5.5rem;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:.4rem;animation:fadeUp .9s ease .8s both}
+    .scroll-pip span{font-family:var(--FM);font-size:.5rem;letter-spacing:.35em;text-transform:uppercase;color:var(--muted)}
+    .pip-line{width:1px;height:2.5rem;background:linear-gradient(to bottom,var(--gold),transparent);animation:pipPulse 2.2s ease-in-out infinite}
+
+    /* ── TICKER ── */
+    .ticker{background:var(--gold);padding:.65rem 0;overflow:hidden;white-space:nowrap}
+    .ticker-track{display:inline-flex;animation:tickerRoll 26s linear infinite}
+    .ti{font-family:var(--FM);font-size:.6rem;letter-spacing:.3em;text-transform:uppercase;color:var(--void);padding:0 2.5rem;font-weight:500}
+    .ts{color:rgba(5,5,10,.35)}
+
+    /* ── BRANDS STRIP ── */
+    .brands{padding:2.5rem 3rem;border-bottom:1px solid var(--bsub);display:flex;align-items:center;gap:3rem;overflow:hidden}
+    .brands-label{font-family:var(--FM);font-size:.55rem;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);white-space:nowrap;flex-shrink:0}
+    .brands-track{display:flex;gap:3.5rem;animation:tickerRoll 20s linear infinite;align-items:center}
+    .brand-name{font-family:var(--FS);font-size:1.2rem;letter-spacing:.22em;color:var(--muted);white-space:nowrap;transition:color .25s;opacity:.5}
+    .brand-name:hover{opacity:1;color:var(--gold)}
+
+    /* ── SECTION COMMONS ── */
+    .sec-label{font-family:var(--FM);font-size:.6rem;letter-spacing:.4em;text-transform:uppercase;color:var(--gold);display:flex;align-items:center;gap:.75rem;margin-bottom:1.5rem}
+    .sec-label::before{content:'';display:block;width:1.5rem;height:1px;background:var(--gold)}
+    .sec-title{font-family:var(--FD);font-size:clamp(2.5rem,5vw,4.8rem);font-weight:300;line-height:1;letter-spacing:-.02em}
+    .sec-title em{font-style:italic;color:var(--gold)}
+    .hr{height:1px;background:linear-gradient(to right,transparent,var(--border),transparent)}
+    .rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+    .rv.in{opacity:1;transform:none}
+    .d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}.d4{transition-delay:.4s}
+
+    /* ── SERVICES ── */
+    .services{padding:7rem 3rem}
+    .svc-head{display:grid;grid-template-columns:1fr auto;align-items:end;gap:3rem;margin-bottom:4rem}
+    .svc-head-desc{font-family:var(--FD);font-size:.98rem;color:var(--dim);max-width:280px;line-height:1.85;text-align:right}
+    .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--bsub)}
+    .svc-card{background:var(--dark);padding:2.75rem 2.5rem;position:relative;overflow:hidden;transition:background .35s;cursor:default}
+    .svc-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(to right,var(--gold),var(--cyan));transform:scaleX(0);transform-origin:left;transition:transform .4s ease}
+    .svc-card:hover::before{transform:scaleX(1)}
+    .svc-card:hover{background:var(--surface)}
+    .svc-icon{width:3rem;height:3rem;margin-bottom:2rem;color:var(--gold);opacity:.7}
+    .svc-num{font-family:var(--FS);font-size:5rem;color:rgba(255,255,255,.03);line-height:1;position:absolute;top:2rem;right:2rem;pointer-events:none;transition:color .35s}
+    .svc-card:hover .svc-num{color:rgba(200,169,110,.06)}
+    .svc-name{font-family:var(--FD);font-size:1.85rem;font-weight:600;line-height:1.1;margin-bottom:.9rem}
+    .svc-desc{font-family:var(--FD);font-size:.93rem;color:var(--dim);line-height:1.85;margin-bottom:2rem}
+    .svc-features{list-style:none;display:flex;flex-direction:column;gap:.6rem}
+    .svc-features li{font-family:var(--FM);font-size:.6rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;gap:.8rem}
+    .svc-features li::before{content:'';display:block;width:1rem;height:1px;background:var(--gold-dk);flex-shrink:0}
+
+    /* ── STATS STRIP ── */
+    .stats-strip{background:var(--surface);border-top:1px solid var(--bsub);border-bottom:1px solid var(--bsub);display:grid;grid-template-columns:repeat(4,1fr)}
+    .sstat{padding:3rem 2.5rem;border-right:1px solid var(--bsub);text-align:center}
+    .sstat:last-child{border-right:none}
+    .sstat-num{font-family:var(--FS);font-size:3.5rem;letter-spacing:.06em;line-height:1;color:var(--white)}
+    .sstat-num .sfx{color:var(--gold);font-size:2rem}
+    .sstat-lbl{font-family:var(--FM);font-size:.58rem;letter-spacing:.28em;text-transform:uppercase;color:var(--muted);margin-top:.5rem}
+
+    /* ── BEFORE / AFTER ── */
+    .ba-section{padding:7rem 3rem;position:relative}
+    .ba-header{margin-bottom:3.5rem}
+    .ba-wrap{position:relative;width:100%;aspect-ratio:16/6;overflow:hidden;cursor:col-resize;user-select:none;border:1px solid var(--bsub)}
+    .ba-panel{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+    .ba-before{background:linear-gradient(145deg,#1a1510 0%,#2a2218 20%,#1e1c18 40%,#282420 60%,#1a1812 80%,#141210 100%)}
+    /* Simulate worn paint with subtle texture */
+    .ba-before::after{content:'';position:absolute;inset:0;background:repeating-linear-gradient(88deg,transparent,transparent 40px,rgba(255,255,255,.01) 40px,rgba(255,255,255,.01) 41px),repeating-linear-gradient(2deg,transparent,transparent 60px,rgba(0,0,0,.03) 60px,rgba(0,0,0,.03) 62px)}
+    .ba-after{clip-path:inset(0 50% 0 0);transition:clip-path 0s;background:linear-gradient(145deg,#0a0808 0%,#1a1208 10%,#2a1e0a 20%,#c8a96e 28%,#e8c880 32%,#f0d890 36%,#c8a96e 42%,#8a6a30 50%,#1a1208 65%,#0c0a06 80%,#060504 100%)}
+    /* Simulated glossy reflection */
+    .ba-after::before{content:'';position:absolute;inset:0;background:linear-gradient(160deg,transparent 30%,rgba(255,255,255,.04) 45%,rgba(255,255,255,.08) 50%,rgba(255,255,255,.04) 55%,transparent 70%)}
+    .ba-label{position:absolute;top:1.5rem;font-family:var(--FM);font-size:.58rem;letter-spacing:.28em;text-transform:uppercase;padding:.4rem 1rem;border:1px solid}
+    .ba-label-before{left:1.5rem;color:var(--dim);border-color:var(--bsub)}
+    .ba-label-after{right:1.5rem;color:var(--gold);border-color:var(--gold)}
+    .ba-label-after{clip-path:inset(0 0 0 0)} /* stays visible */
+    .ba-divider{position:absolute;top:0;bottom:0;left:50%;width:2px;background:white;transform:translateX(-50%);cursor:col-resize;z-index:10}
+    .ba-handle{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:2.8rem;height:2.8rem;border-radius:50%;background:white;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(0,0,0,.5)}
+    .ba-arrows{font-size:.8rem;color:#333;letter-spacing:-.1em}
+    .ba-caption{text-align:center;margin-top:1.5rem;font-family:var(--FM);font-size:.58rem;letter-spacing:.28em;text-transform:uppercase;color:var(--muted)}
+
+    /* ── WHY US ── */
+    .why{padding:7rem 3rem;background:var(--surface);position:relative;overflow:hidden}
+    .why::before{content:'';position:absolute;top:-30%;right:-10%;width:50%;height:160%;background:radial-gradient(ellipse,rgba(0,200,232,.04) 0%,transparent 70%);pointer-events:none}
+    .why-grid{display:grid;grid-template-columns:1fr 1fr;gap:6rem;align-items:start;position:relative;z-index:1}
+    .why-intro{font-family:var(--FD);font-size:1.05rem;color:var(--dim);line-height:1.9;margin:2rem 0 3rem}
+    .why-link{display:inline-flex;align-items:center;gap:1rem;font-family:var(--FM);font-size:.65rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);border-bottom:1px solid var(--gold-dk);padding-bottom:.35rem;transition:gap .25s,border-color .25s}
+    .why-link:hover{gap:1.75rem;border-color:var(--gold)}
+    .pillars{display:flex;flex-direction:column}
+    .pillar{padding:2rem 0;border-bottom:1px solid var(--bsub);display:grid;grid-template-columns:3rem 1fr;gap:2rem;align-items:start;transition:padding-left .3s}
+    .pillar:first-child{border-top:1px solid var(--bsub)}
+    .pillar:hover{padding-left:.75rem}
+    .pillar-n{font-family:var(--FS);font-size:1.8rem;color:var(--gold-dk);line-height:1;letter-spacing:.04em}
+    .pillar-title{font-family:var(--FD);font-size:1.15rem;font-weight:600;margin-bottom:.35rem}
+    .pillar-desc{font-family:var(--FD);font-size:.9rem;color:var(--dim);line-height:1.75}
+
+    /* ── PRICING ── */
+    .pricing{padding:7rem 3rem}
+    .pricing-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--bsub);margin-top:4rem}
+    .price-card{background:var(--dark);padding:3rem 2.5rem;position:relative;transition:background .35s}
+    .price-card.featured{background:var(--surface)}
+    .price-card.featured::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(to right,var(--gold),var(--cyan))}
+    .price-badge{font-family:var(--FM);font-size:.55rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin-bottom:1.75rem;display:block}
+    .price-tier{font-family:var(--FD);font-size:1.75rem;font-weight:600;margin-bottom:.5rem}
+    .price-sub{font-family:var(--FM);font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-bottom:2rem}
+    .price-from{font-family:var(--FM);font-size:.55rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:.25rem}
+    .price-amount{font-family:var(--FS);font-size:3.2rem;letter-spacing:.06em;line-height:1;color:var(--white);margin-bottom:.25rem}
+    .price-amount span{font-size:1.6rem;color:var(--gold)}
+    .price-note{font-family:var(--FM);font-size:.55rem;letter-spacing:.15em;color:var(--muted);margin-bottom:2.5rem}
+    .price-features{list-style:none;display:flex;flex-direction:column;gap:.8rem;margin-bottom:2.5rem}
+    .price-features li{font-family:var(--FD);font-size:.95rem;color:var(--dim);display:flex;align-items:flex-start;gap:.75rem;line-height:1.5}
+    .price-features li::before{content:'✓';font-family:var(--FM);font-size:.6rem;color:var(--gold);flex-shrink:0;margin-top:.2rem}
+    .price-cta{display:block;font-family:var(--FM);font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;padding:.9rem 2rem;text-align:center;border:1px solid var(--gold);color:var(--gold);transition:background .25s,color .25s}
+    .price-cta:hover,.price-card.featured .price-cta{background:var(--gold);color:var(--void)}
+    .price-card.featured .price-cta:hover{opacity:.85}
+
+    /* ── PROCESS ── */
+    .process{padding:7rem 3rem}
+    .process-steps{display:grid;grid-template-columns:repeat(4,1fr);position:relative;margin-top:5rem}
+    .process-steps::before{content:'';position:absolute;top:.45rem;left:2.5rem;right:2.5rem;height:1px;background:linear-gradient(to right,var(--gold-dk),var(--cyan-dk));z-index:0}
+    .step{padding:0 2.5rem 3rem}
+    .step-dot{width:1rem;height:1rem;border:2px solid var(--gold-dk);border-radius:50%;background:var(--void);position:relative;z-index:1;margin-bottom:2.25rem;transition:border-color .3s,box-shadow .3s,background .3s}
+    .step:hover .step-dot{border-color:var(--gold);background:var(--gold);box-shadow:0 0 0 6px rgba(200,169,110,.12)}
+    .step-n{font-family:var(--FS);font-size:.72rem;letter-spacing:.25em;color:var(--gold);margin-bottom:1rem}
+    .step-title{font-family:var(--FD);font-size:1.4rem;font-weight:600;line-height:1.15;margin-bottom:.7rem}
+    .step-desc{font-family:var(--FD);font-size:.9rem;color:var(--dim);line-height:1.75}
+
+    /* ── TESTIMONIALS ── */
+    .testimonials{padding:7rem 3rem;background:var(--dark)}
+    .test-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:4rem}
+    .test-card{background:var(--surface);border:1px solid var(--bsub);padding:2.5rem;position:relative;transition:border-color .3s,transform .3s}
+    .test-card:hover{border-color:var(--border);transform:translateY(-3px)}
+    .test-mark{position:absolute;top:1.5rem;right:1.75rem;font-family:var(--FD);font-size:5rem;line-height:1;font-style:italic;color:rgba(200,169,110,.07);pointer-events:none}
+    .test-stars{font-size:.65rem;color:var(--gold);letter-spacing:.15rem;margin-bottom:1.5rem}
+    .test-text{font-family:var(--FD);font-size:1rem;font-weight:300;font-style:italic;color:var(--dim);line-height:1.85;margin-bottom:2rem}
+    .test-author{display:flex;align-items:center;gap:1rem}
+    .test-avatar{width:2.6rem;height:2.6rem;border-radius:50%;background:var(--raised);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;font-family:var(--FS);font-size:.95rem;color:var(--gold);flex-shrink:0}
+    .test-name{font-family:var(--FD);font-size:.95rem;font-weight:600}
+    .test-vehicle{font-family:var(--FM);font-size:.55rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-top:.12rem}
+
+    /* ── FAQ ── */
+    .faq{padding:7rem 3rem;background:var(--surface)}
+    .faq-list{margin-top:4rem;display:flex;flex-direction:column}
+    .faq-item{border-bottom:1px solid var(--bsub)}
+    .faq-item:first-child{border-top:1px solid var(--bsub)}
+    .faq-q{font-family:var(--FD);font-size:1.25rem;font-weight:400;padding:1.75rem 0;display:flex;justify-content:space-between;align-items:center;cursor:pointer;gap:2rem;transition:color .25s}
+    .faq-q:hover{color:var(--gold)}
+    .faq-icon{font-family:var(--FM);font-size:.9rem;color:var(--gold);flex-shrink:0;transition:transform .35s}
+    .faq-item.open .faq-icon{transform:rotate(45deg)}
+    .faq-a{font-family:var(--FD);font-size:.98rem;font-weight:300;color:var(--dim);line-height:1.85;max-height:0;overflow:hidden;transition:max-height .4s ease,padding .4s ease}
+    .faq-item.open .faq-a{max-height:300px;padding-bottom:1.75rem}
+
+    /* ── AREAS ── */
+    .areas{padding:5rem 3rem;border-top:1px solid var(--bsub)}
+    .areas-inner{display:flex;align-items:center;gap:4rem;flex-wrap:wrap}
+    .areas-label{font-family:var(--FD);font-size:1.5rem;font-weight:300;flex-shrink:0;white-space:nowrap}
+    .areas-label em{font-style:italic;color:var(--gold)}
+    .areas-tags{display:flex;flex-wrap:wrap;gap:.6rem;flex:1}
+    .atag{font-family:var(--FM);font-size:.56rem;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);border:1px solid var(--bsub);padding:.4rem 1rem;transition:color .25s,border-color .25s}
+    .atag:hover{color:var(--gold);border-color:var(--gold-dk)}
+
+    /* ── CTA ── */
+    .cta-sec{padding:9rem 3rem;text-align:center;position:relative;overflow:hidden}
+    .cta-sec::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 70% 70% at 50% 50%,rgba(200,169,110,.07) 0%,transparent 70%),radial-gradient(ellipse 50% 50% at 50% 50%,rgba(0,200,232,.03) 0%,transparent 60%);pointer-events:none}
+    .cta-ghost{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);font-family:var(--FS);font-size:clamp(5rem,22vw,28rem);color:rgba(255,255,255,.01);pointer-events:none;white-space:nowrap;letter-spacing:.05em}
+    .cta-inner{position:relative;z-index:1}
+    .cta-tag{font-family:var(--FM);font-size:.6rem;letter-spacing:.42em;text-transform:uppercase;color:var(--cyan);display:block;margin-bottom:2rem}
+    .cta-h2{font-family:var(--FD);font-size:clamp(3rem,8vw,8rem);font-weight:300;line-height:.9;letter-spacing:-.025em;margin-bottom:2rem}
+    .cta-h2 em{font-style:italic;color:var(--gold)}
+    .cta-sub{font-family:var(--FD);font-size:1.05rem;color:var(--dim);max-width:460px;margin:0 auto 3rem;line-height:1.85}
+    .cta-btns{display:flex;gap:1.75rem;justify-content:center;flex-wrap:wrap;margin-bottom:3.5rem}
+    .cta-phone{font-family:var(--FS);font-size:2.2rem;letter-spacing:.1em;color:var(--white);display:block;margin-bottom:3.5rem;transition:color .25s}
+    .cta-phone:hover{color:var(--gold)}
+    .cta-cells{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--bsub);max-width:660px;margin:0 auto;border:1px solid var(--bsub)}
+    .ccell{background:var(--dark);padding:1.75rem 2rem;text-align:center}
+    .ccell-l{font-family:var(--FM);font-size:.5rem;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);margin-bottom:.5rem}
+    .ccell-v{font-family:var(--FD);font-size:.95rem;color:var(--dim);line-height:1.5}
+
+    /* ── FOOTER ── */
+    footer{border-top:1px solid var(--bsub);padding:2.5rem 3rem;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:2rem}
+    .footer-logo{font-family:var(--FS);font-size:1.1rem;letter-spacing:.18em;color:var(--muted)}
+    .footer-links{display:flex;gap:2rem;list-style:none;flex-wrap:wrap}
+    .footer-links a{font-family:var(--FM);font-size:.56rem;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);transition:color .25s}
+    .footer-links a:hover{color:var(--gold)}
+    .footer-copy{font-family:var(--FM);font-size:.55rem;letter-spacing:.16em;color:var(--muted)}
+
+    /* ── FLOATING CTA ── */
+    .float-cta{position:fixed;bottom:2rem;right:2rem;z-index:400;display:flex;flex-direction:column;gap:.6rem;align-items:flex-end}
+    .float-btn{font-family:var(--FM);font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;padding:.85rem 1.75rem;background:var(--gold);color:var(--void);font-weight:500;box-shadow:0 8px 30px rgba(200,169,110,.3);transition:transform .25s,box-shadow .25s;white-space:nowrap}
+    .float-btn:hover{transform:translateY(-2px);box-shadow:0 12px 40px rgba(200,169,110,.4)}
+    .float-badge{font-family:var(--FM);font-size:.5rem;letter-spacing:.2em;text-transform:uppercase;padding:.3rem .8rem;background:rgba(5,5,10,.9);color:var(--gold);border:1px solid var(--gold-dk);backdrop-filter:blur(10px)}
+
+    /* ── KEYFRAMES ── */
+    @keyframes fadeUp{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+    @keyframes tickerRoll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+    @keyframes shimmerSweep{0%,100%{background-position:200% 0}50%{background-position:-200% 0}}
+    @keyframes pipPulse{0%,100%{opacity:.3;transform:scaleY(1)}50%{opacity:1;transform:scaleY(1.1)}}
+    @keyframes countUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+
+    /* ── RESPONSIVE ── */
+    @media(max-width:1024px){
+      nav{padding:1.2rem 2rem}
+      .nav-links{display:none}
+      .hero{padding:5rem 2rem 12rem;flex-direction:column;align-items:flex-start;justify-content:flex-end;min-height:100svh}
+      .hero-car-wrap{width:85%;left:50%;right:auto;transform:translateX(-50%);top:6rem;opacity:.35}
+      .hero-stats-strip{grid-template-columns:repeat(3,1fr)}
+      .hstat{padding:1.25rem 2rem}
+      .svc-grid,.test-grid,.pricing-grid{grid-template-columns:1fr}
+      .svc-head{grid-template-columns:1fr}
+      .svc-head-desc{text-align:left;max-width:100%}
+      .why-grid{grid-template-columns:1fr;gap:4rem}
+      .process-steps{grid-template-columns:repeat(2,1fr)}
+      .cta-cells{grid-template-columns:1fr}
+      .areas-inner{flex-direction:column;align-items:flex-start;gap:2rem}
+      footer{padding:2rem}
+      .stats-strip{grid-template-columns:repeat(2,1fr)}
+      .brands{padding:2rem}
+    }
+    @media(max-width:640px){
+      .hero{padding:4rem 1.5rem 12rem}
+      .process-steps{grid-template-columns:1fr}
+      .process-steps::before{display:none}
+      .services,.why,.process,.testimonials,.faq,.ba-section,.pricing{padding:5rem 1.5rem}
+      .cta-sec{padding:6rem 1.5rem}
+      .areas{padding:4rem 1.5rem}
+      .stats-strip{grid-template-columns:1fr}
+      .hero-stats-strip{grid-template-columns:1fr}
+      .float-cta{bottom:1rem;right:1rem}
+    }
+  </style>
+</head>
+<body>
+
+<!-- FLOATING CTA -->
+<div class="float-cta">
+  <div class="float-badge">Free Quote · 24hr Response</div>
+  <a href="tel:+61XXXXXXXXX" class="float-btn">📞 Call Now</a>
+</div>
+
+<!-- NAV -->
+<nav id="nav">
+  <div class="nav-logo">
+    <div class="nav-logo-main">NEXTLVL</div>
+    <div class="nav-logo-sub">Protection · Brisbane QLD</div>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#pricing">Pricing</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#faq">FAQ</a></li>
+    <li><a href="#contact" class="nav-cta">Free Quote</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-ghost" aria-hidden="true">PPF</div>
+
+  <!-- SVG Car -->
+  <div class="hero-car-wrap">
+    <div style="position:relative">
+      <svg class="hero-car-svg" viewBox="0 0 560 180" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <!-- Shadow -->
+        <ellipse cx="285" cy="172" rx="240" ry="6" fill="rgba(0,0,0,0.5)"/>
+        <!-- Wheel arch cutout bg (match hero bg) -->
+        <circle cx="148" cy="148" r="30" fill="#0C0C18"/>
+        <circle cx="418" cy="148" r="30" fill="#0C0C18"/>
+        <!-- Car body -->
+        <path d="M 38,148 L 42,135 Q 46,124 58,116 L 88,104 L 126,90 L 155,76 L 172,56 L 192,38 L 252,30 L 330,30 L 372,36 L 396,52 L 420,72 L 440,90 L 458,106 L 465,120 L 468,135 L 468,148 Z"
+              fill="currentColor" opacity="0.07" stroke="currentColor" stroke-width="1.2" opacity="0.35"/>
+        <!-- Roof highlight -->
+        <path d="M 172,56 L 192,38 L 252,30 L 330,30 L 372,36 L 396,52 L 420,72 L 158,72 Z"
+              fill="currentColor" opacity="0.06"/>
+        <!-- Windshield -->
+        <path d="M 172,56 L 192,38 L 250,32 L 250,70 L 160,70 Z"
+              fill="none" stroke="currentColor" stroke-width="1" opacity="0.25"/>
+        <!-- Rear window -->
+        <path d="M 332,31 L 370,37 L 394,52 L 416,70 L 318,70 Z"
+              fill="none" stroke="currentColor" stroke-width="1" opacity="0.25"/>
+        <!-- Door line -->
+        <line x1="258" y1="70" x2="258" y2="110" stroke="currentColor" stroke-width="0.8" opacity="0.2"/>
+        <line x1="316" y1="70" x2="316" y2="110" stroke="currentColor" stroke-width="0.8" opacity="0.2"/>
+        <!-- Side mirror -->
+        <path d="M 158,70 L 148,62 L 155,58 L 165,65 Z" fill="currentColor" opacity="0.2"/>
+        <!-- Front details -->
+        <line x1="42" y1="130" x2="65" y2="118" stroke="currentColor" stroke-width="1" opacity="0.3"/>
+        <line x1="42" y1="140" x2="62" y2="136" stroke="currentColor" stroke-width="0.8" opacity="0.2"/>
+        <!-- Rear details -->
+        <line x1="464" y1="128" x2="442" y2="118" stroke="currentColor" stroke-width="1" opacity="0.3"/>
+        <!-- Wheels -->
+        <circle cx="148" cy="148" r="29" fill="none" stroke="currentColor" stroke-width="1.5" opacity="0.5"/>
+        <circle cx="148" cy="148" r="18" fill="none" stroke="currentColor" stroke-width="1" opacity="0.3"/>
+        <circle cx="148" cy="148" r="9" fill="none" stroke="currentColor" stroke-width="1" opacity="0.3"/>
+        <circle cx="148" cy="148" r="3" fill="currentColor" opacity="0.4"/>
+        <circle cx="418" cy="148" r="29" fill="none" stroke="currentColor" stroke-width="1.5" opacity="0.5"/>
+        <circle cx="418" cy="148" r="18" fill="none" stroke="currentColor" stroke-width="1" opacity="0.3"/>
+        <circle cx="418" cy="148" r="9" fill="none" stroke="currentColor" stroke-width="1" opacity="0.3"/>
+        <circle cx="418" cy="148" r="3" fill="currentColor" opacity="0.4"/>
+        <!-- Gold accent line (PPF edge) -->
+        <path d="M 88,104 L 126,90 L 155,76" stroke="#C8A96E" stroke-width="1" opacity="0.4" stroke-dasharray="3 3"/>
+        <!-- Cyan scan line (film application) -->
+        <line x1="0" y1="90" x2="560" y2="90" stroke="#00C8E8" stroke-width="0.5" opacity="0.08"/>
+      </svg>
+      <!-- Film shimmer effect -->
+      <div class="car-shimmer" style="position:absolute;inset:0;pointer-events:none"></div>
+    </div>
+  </div>
+
+  <div class="hero-left">
+    <div class="hero-badge">Brisbane's Premier PPF Specialist</div>
+    <h1 class="hero-h1">
+      Your Paint<br>
+      <em>Deserves</em><br>
+      <strong>Armour.</strong>
+    </h1>
+    <p class="hero-sub">Precision paint protection film for Brisbane's most discerning vehicle owners. Military-grade protection. Invisible results. A decade of coverage.</p>
+    <div class="hero-actions">
+      <a href="#contact" class="btn-primary">Get a Free Quote</a>
+      <a href="#services" class="btn-ghost">Our Services</a>
+    </div>
+  </div>
+
+  <div class="hero-stats-strip">
+    <div class="hstat">
+      <div class="hstat-num">500<sup>+</sup></div>
+      <div class="hstat-lbl">Vehicles Protected</div>
+    </div>
+    <div class="hstat">
+      <div class="hstat-num">10<sup>yr</sup></div>
+      <div class="hstat-lbl">PPF Warranty</div>
+    </div>
+    <div class="hstat">
+      <div class="hstat-num">4.9<sup>★</sup></div>
+      <div class="hstat-lbl">Google Rating</div>
+    </div>
+  </div>
+
+  <div class="scroll-pip" aria-hidden="true">
+    <span>Scroll</span>
+    <div class="pip-line"></div>
+  </div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span class="ti">Paint Protection Film <span class="ts">◆</span></span>
+    <span class="ti">Ceramic Coating <span class="ts">◆</span></span>
+    <span class="ti">Window Tinting <span class="ts">◆</span></span>
+    <span class="ti">Self-Healing Film <span class="ts">◆</span></span>
+    <span class="ti">Headlight Protection <span class="ts">◆</span></span>
+    <span class="ti">Serving Greater Brisbane <span class="ts">◆</span></span>
+    <span class="ti">Paint Protection Film <span class="ts">◆</span></span>
+    <span class="ti">Ceramic Coating <span class="ts">◆</span></span>
+    <span class="ti">Window Tinting <span class="ts">◆</span></span>
+    <span class="ti">Self-Healing Film <span class="ts">◆</span></span>
+    <span class="ti">Headlight Protection <span class="ts">◆</span></span>
+    <span class="ti">Serving Greater Brisbane <span class="ts">◆</span></span>
+  </div>
+</div>
+
+<!-- BRANDS -->
+<div class="brands">
+  <div class="brands-label">Certified with</div>
+  <div class="brands-track">
+    <span class="brand-name">XPEL</span>
+    <span class="brand-name">STEK</span>
+    <span class="brand-name">3M</span>
+    <span class="brand-name">LLUMAR</span>
+    <span class="brand-name">GYEON</span>
+    <span class="brand-name">GTECHNIQ</span>
+    <span class="brand-name">SUNTEK</span>
+    <span class="brand-name">XPEL</span>
+    <span class="brand-name">STEK</span>
+    <span class="brand-name">3M</span>
+    <span class="brand-name">LLUMAR</span>
+    <span class="brand-name">GYEON</span>
+    <span class="brand-name">GTECHNIQ</span>
+    <span class="brand-name">SUNTEK</span>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="hr"></div><br><br>
+  <div class="svc-head rv">
+    <div>
+      <div class="sec-label">What We Offer</div>
+      <h2 class="sec-title">Precision<br><em>Protection</em><br>Systems</h2>
+    </div>
+    <p class="svc-head-desc">Every service is executed with obsessive attention to detail. We protect what you've worked hard to own.</p>
+  </div>
+  <div class="svc-grid">
+    <div class="svc-card rv">
+      <div class="svc-num">01</div>
+      <svg class="svc-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+        <path d="M24 4L8 12v16c0 10 16 18 16 18s16-8 16-18V12L24 4z"/>
+        <path d="M18 24l4 4 8-8" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <h3 class="svc-name">Paint Protection Film</h3>
+      <p class="svc-desc">Optically clear, self-healing urethane film that shields your paintwork from stone chips, scratches, UV damage, and contaminants. Invisible protection that lasts a decade.</p>
+      <ul class="svc-features">
+        <li>Full front end coverage</li>
+        <li>Partial &amp; full body wraps</li>
+        <li>Self-healing technology</li>
+        <li>10-year manufacturer warranty</li>
+        <li>Xpel, STEK &amp; 3M film brands</li>
+      </ul>
+    </div>
+    <div class="svc-card rv d1">
+      <div class="svc-num">02</div>
+      <svg class="svc-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+        <circle cx="24" cy="24" r="18"/>
+        <path d="M24 8v4M24 36v4M8 24h4M36 24h4" stroke-linecap="round"/>
+        <circle cx="24" cy="24" r="8"/>
+        <path d="M17 17l3 3M28 28l3 3M17 31l3-3M28 20l3-3" stroke-linecap="round"/>
+      </svg>
+      <h3 class="svc-name">Ceramic Coating</h3>
+      <p class="svc-desc">Nano-ceramic polymer that bonds permanently to your paint, creating a hydrophobic, self-cleaning surface with extreme gloss depth and chemical resistance.</p>
+      <ul class="svc-features">
+        <li>9H hardness protection</li>
+        <li>Hydrophobic water beading</li>
+        <li>UV &amp; oxidation resistance</li>
+        <li>5-year coating warranty</li>
+        <li>Gyeon &amp; Gtechniq certified</li>
+      </ul>
+    </div>
+    <div class="svc-card rv d2">
+      <div class="svc-num">03</div>
+      <svg class="svc-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+        <rect x="4" y="12" width="40" height="28" rx="2"/>
+        <path d="M4 20h40M16 12V8M32 12V8" stroke-linecap="round"/>
+        <path d="M12 28h6M20 28h16" stroke-linecap="round" opacity=".5"/>
+      </svg>
+      <h3 class="svc-name">Window Tinting</h3>
+      <p class="svc-desc">Premium ceramic IR window film that blocks heat, UV rays, and glare — while adding a sleek, sophisticated look to any vehicle.</p>
+      <ul class="svc-features">
+        <li>Ceramic IR heat rejection</li>
+        <li>99% UV protection</li>
+        <li>Compliant to QLD regulations</li>
+        <li>Lifetime warranty film</li>
+        <li>XPEL Prime XR series</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- STATS STRIP -->
+<div class="stats-strip">
+  <div class="sstat rv">
+    <div class="sstat-num" data-target="500">0<span class="sfx">+</span></div>
+    <div class="sstat-lbl">Vehicles Protected</div>
+  </div>
+  <div class="sstat rv d1">
+    <div class="sstat-num">10<span class="sfx">yr</span></div>
+    <div class="sstat-lbl">PPF Warranty</div>
+  </div>
+  <div class="sstat rv d2">
+    <div class="sstat-num" data-target="127">0<span class="sfx">+</span></div>
+    <div class="sstat-lbl">5-Star Reviews</div>
+  </div>
+  <div class="sstat rv d3">
+    <div class="sstat-num">4.9<span class="sfx">★</span></div>
+    <div class="sstat-lbl">Google Rating</div>
+  </div>
+</div>
+
+<!-- BEFORE / AFTER -->
+<section class="ba-section" id="results">
+  <div class="hr"></div><br><br>
+  <div class="ba-header rv">
+    <div class="sec-label">See the Difference</div>
+    <h2 class="sec-title">Before &amp; <em>After</em></h2>
+    <p style="font-family:var(--FD);font-size:1rem;color:var(--dim);margin-top:1rem;max-width:480px;line-height:1.85">Drag the slider to see the transformation NextLvl Protection delivers on every vehicle.</p>
+  </div>
+  <div class="ba-wrap rv" id="baSlider">
+    <div class="ba-panel ba-before">
+      <span class="ba-label ba-label-before">Unprotected</span>
+    </div>
+    <div class="ba-panel ba-after" id="baAfter">
+      <span class="ba-label ba-label-after">NextLvl Protected</span>
+    </div>
+    <div class="ba-divider" id="baDivider">
+      <div class="ba-handle">
+        <span class="ba-arrows">◀▶</span>
+      </div>
+    </div>
+  </div>
+  <div class="ba-caption">Drag left or right · PPF + Ceramic Coating result</div>
+</section>
+
+<!-- WHY US -->
+<section class="why" id="about">
+  <div class="why-grid">
+    <div class="rv">
+      <div class="sec-label">Why NextLvl</div>
+      <h2 class="sec-title">Craft Over<br><em>Volume</em></h2>
+      <p class="why-intro">We're not a production line. Every vehicle that enters our workshop receives the same meticulous care — from prep and decontamination through to final inspection. We stake our reputation on every single install.</p>
+      <a href="#contact" class="why-link">Start the conversation →</a>
+    </div>
+    <div class="pillars">
+      <div class="pillar rv">
+        <div class="pillar-n">01</div>
+        <div><div class="pillar-title">Certified Installers</div><p class="pillar-desc">Factory-trained and certified by Xpel, STEK, and Gtechniq. Your vehicle is in expert, accountable hands.</p></div>
+      </div>
+      <div class="pillar rv d1">
+        <div class="pillar-n">02</div>
+        <div><div class="pillar-title">Computer-Cut Precision</div><p class="pillar-desc">Every template is laser-plotted from our pattern library — no bulk-cutting, no guesswork. Millimetre-perfect edge-to-edge coverage.</p></div>
+      </div>
+      <div class="pillar rv d2">
+        <div class="pillar-n">03</div>
+        <div><div class="pillar-title">Dust-Free Install Bay</div><p class="pillar-desc">Our climate-controlled facility minimises contamination during installation — critical for a flawless, bubble-free finish.</p></div>
+      </div>
+      <div class="pillar rv d3">
+        <div class="pillar-n">04</div>
+        <div><div class="pillar-title">Backed by Warranty</div><p class="pillar-desc">All products carry manufacturer warranties, plus our own workmanship guarantee. We stand behind every install, long after you drive away.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="pricing" id="pricing">
+  <div class="hr"></div><br><br>
+  <div class="rv">
+    <div class="sec-label">Investment</div>
+    <h2 class="sec-title">Protection<br><em>Packages</em></h2>
+  </div>
+  <div class="pricing-grid">
+    <div class="price-card rv">
+      <span class="price-badge">Entry · Most Exposed Areas</span>
+      <div class="price-tier">Front End</div>
+      <div class="price-sub">PPF Coverage</div>
+      <div class="price-from">Starting from</div>
+      <div class="price-amount"><span>$</span>799</div>
+      <div class="price-note">Varies by vehicle size &amp; film brand</div>
+      <ul class="price-features">
+        <li>Full bonnet / hood</li>
+        <li>Front bumper</li>
+        <li>Front guards / fenders</li>
+        <li>Headlight covers</li>
+        <li>10-year film warranty</li>
+      </ul>
+      <a href="#contact" class="price-cta">Get a Quote</a>
+    </div>
+    <div class="price-card featured rv d1">
+      <span class="price-badge">★ Most Popular · Best Value</span>
+      <div class="price-tier">Full Body</div>
+      <div class="price-sub">PPF Coverage</div>
+      <div class="price-from">Starting from</div>
+      <div class="price-amount"><span>$</span>3,499</div>
+      <div class="price-note">Varies by vehicle size &amp; film brand</div>
+      <ul class="price-features">
+        <li>Complete vehicle coverage</li>
+        <li>All panels, roof &amp; mirrors</li>
+        <li>Door edges &amp; sills</li>
+        <li>Trunk lid &amp; rear bumper</li>
+        <li>10-year film warranty</li>
+        <li>Post-install ceramic sealant</li>
+      </ul>
+      <a href="#contact" class="price-cta">Get a Quote</a>
+    </div>
+    <div class="price-card rv d2">
+      <span class="price-badge">Ultimate · Full Protection Suite</span>
+      <div class="price-tier">PPF + Ceramic</div>
+      <div class="price-sub">Ultimate Package</div>
+      <div class="price-from">Starting from</div>
+      <div class="price-amount"><span>$</span>5,999</div>
+      <div class="price-note">Varies by vehicle size &amp; products</div>
+      <ul class="price-features">
+        <li>Full body PPF installation</li>
+        <li>Professional paint correction</li>
+        <li>9H ceramic coating (all panels)</li>
+        <li>Window tinting included</li>
+        <li>10yr PPF + 5yr ceramic warranty</li>
+        <li>Annual maintenance check</li>
+      </ul>
+      <a href="#contact" class="price-cta">Get a Quote</a>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="process" id="process">
+  <div class="hr"></div><br><br>
+  <div class="rv">
+    <div class="sec-label">How It Works</div>
+    <h2 class="sec-title">From Quote<br>to <em>Protected</em></h2>
+  </div>
+  <div class="process-steps">
+    <div class="step rv">
+      <div class="step-dot"></div>
+      <div class="step-n">Step 01</div>
+      <h3 class="step-title">Free Consultation &amp; Quote</h3>
+      <p class="step-desc">Tell us about your vehicle and goals. We'll recommend the right protection level and provide a transparent, itemised quote — no surprises.</p>
+    </div>
+    <div class="step rv d1">
+      <div class="step-dot"></div>
+      <div class="step-n">Step 02</div>
+      <h3 class="step-title">Vehicle Preparation</h3>
+      <p class="step-desc">Full decontamination wash, clay bar treatment, and paint correction where needed — a flawless base before any film is applied.</p>
+    </div>
+    <div class="step rv d2">
+      <div class="step-dot"></div>
+      <div class="step-n">Step 03</div>
+      <h3 class="step-title">Precision Installation</h3>
+      <p class="step-desc">Computer-plotted templates installed by certified technicians in our dust-controlled bay. Every panel checked, every edge sealed.</p>
+    </div>
+    <div class="step rv d3">
+      <div class="step-dot"></div>
+      <div class="step-n">Step 04</div>
+      <h3 class="step-title">Inspection &amp; Handover</h3>
+      <p class="step-desc">Multi-point quality control, then we walk you through warranty documentation and aftercare. You leave knowing your car is properly protected.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials" id="testimonials">
+  <div class="rv">
+    <div class="sec-label">Client Reviews</div>
+    <h2 class="sec-title">Brisbane Drivers<br><em>Trust</em> NextLvl</h2>
+  </div>
+  <div class="test-grid">
+    <div class="test-card rv">
+      <div class="test-mark" aria-hidden="true">"</div>
+      <div class="test-stars">★★★★★</div>
+      <p class="test-text">"Had full front-end PPF done on my GT-R. The result is absolutely immaculate — you genuinely cannot tell it's there. These guys are the real deal. Worth every cent."</p>
+      <div class="test-author">
+        <div class="test-avatar" aria-hidden="true">JM</div>
+        <div><div class="test-name">James M.</div><div class="test-vehicle">Nissan GT-R R35 · Brisbane CBD</div></div>
+      </div>
+    </div>
+    <div class="test-card rv d1">
+      <div class="test-mark" aria-hidden="true">"</div>
+      <div class="test-stars">★★★★★</div>
+      <p class="test-text">"Brought in my Porsche the week I picked it up — full body PPF and ceramic. The team was meticulous and the communication throughout was exceptional."</p>
+      <div class="test-author">
+        <div class="test-avatar" aria-hidden="true">SC</div>
+        <div><div class="test-name">Sarah C.</div><div class="test-vehicle">Porsche 911 Carrera S · Newstead</div></div>
+      </div>
+    </div>
+    <div class="test-card rv d2">
+      <div class="test-mark" aria-hidden="true">"</div>
+      <div class="test-stars">★★★★★</div>
+      <p class="test-text">"As someone who's been to multiple detailers across Brisbane, NextLvl operates on a completely different level. My M3 looks better than the day I bought it."</p>
+      <div class="test-author">
+        <div class="test-avatar" aria-hidden="true">DL</div>
+        <div><div class="test-name">Daniel L.</div><div class="test-vehicle">BMW M3 Competition · Fortitude Valley</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="rv">
+    <div class="sec-label">Common Questions</div>
+    <h2 class="sec-title">Frequently<br><em>Asked</em></h2>
+  </div>
+  <div class="faq-list rv">
+    <div class="faq-item">
+      <div class="faq-q">How long does PPF installation take?<span class="faq-icon">+</span></div>
+      <div class="faq-a">Front end PPF typically takes 1–2 days. Full body coverage takes 3–5 days depending on the vehicle and film type. We'll give you an exact timeframe during your consultation.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Will the PPF film be visible on my car?<span class="faq-icon">+</span></div>
+      <div class="faq-a">No. Modern PPF films like XPEL Ultimate Plus are optically clear and virtually invisible once installed. Many owners can't tell it's there — even under close inspection. Matte PPF is also available for matte-finish vehicles.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Can PPF be applied over existing paint damage?<span class="faq-icon">+</span></div>
+      <div class="faq-a">We recommend addressing any paint defects before PPF installation, as the film will preserve the current state of your paint. We offer professional paint correction services as part of our preparation process.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">How long does ceramic coating last?<span class="faq-icon">+</span></div>
+      <div class="faq-a">Our professional-grade ceramic coatings last 3–7 years depending on the product tier and how the vehicle is maintained. We offer annual inspection and maintenance services to ensure optimal performance.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Do you offer a warranty on your work?<span class="faq-icon">+</span></div>
+      <div class="faq-a">Absolutely. All films carry the manufacturer's warranty (up to 10 years for PPF, 5 years for ceramic). Additionally, we provide our own workmanship guarantee — if there's an installation defect, we fix it at no cost to you.</div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICE AREAS -->
+<section class="areas" id="areas">
+  <div class="areas-inner">
+    <div class="areas-label rv">Serving <em>Greater Brisbane</em> &amp; Beyond</div>
+    <div class="areas-tags rv d1">
+      <span class="atag">Brisbane CBD</span>
+      <span class="atag">Southside</span>
+      <span class="atag">Northside</span>
+      <span class="atag">Bayside</span>
+      <span class="atag">Ipswich</span>
+      <span class="atag">Logan</span>
+      <span class="atag">Redland City</span>
+      <span class="atag">Moreton Bay</span>
+      <span class="atag">Sunshine Coast</span>
+      <span class="atag">Gold Coast</span>
+      <span class="atag">Toowoomba</span>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-sec" id="contact">
+  <div class="cta-ghost" aria-hidden="true">PROTECT</div>
+  <div class="cta-inner">
+    <span class="cta-tag rv">Ready to protect your vehicle?</span>
+    <h2 class="cta-h2 rv">Let's Elevate<br>Your <em>Investment</em></h2>
+    <p class="cta-sub rv">Get a free, no-obligation quote tailored to your vehicle. Response within 24 hours — usually much sooner.</p>
+    <div class="cta-btns rv">
+      <a href="tel:+61XXXXXXXXX" class="btn-primary">Call Us Now</a>
+      <a href="mailto:info@nextlvlprotection.com.au" class="btn-ghost">Email Enquiry</a>
+    </div>
+    <a href="tel:+61XXXXXXXXX" class="cta-phone rv">(07) XXXX XXXX</a>
+    <div class="cta-cells rv">
+      <div class="ccell"><div class="ccell-l">Location</div><div class="ccell-v">Brisbane, QLD<br>Australia</div></div>
+      <div class="ccell"><div class="ccell-l">Hours</div><div class="ccell-v">Mon–Fri 8am–5pm<br>Sat 8am–1pm</div></div>
+      <div class="ccell"><div class="ccell-l">Response Time</div><div class="ccell-v">Within 24 Hours<br>Usually Sooner</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">NEXTLVL PROTECTION</div>
+  <ul class="footer-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#pricing">Pricing</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#process">Process</a></li>
+    <li><a href="#testimonials">Reviews</a></li>
+    <li><a href="#faq">FAQ</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="footer-copy">© 2025 NextLvl Protection · Brisbane QLD · All rights reserved</div>
+</footer>
+
+<script>
+  // Scroll reveal
+  const rvEls = document.querySelectorAll('.rv');
+  const revealObs = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); });
+  }, { threshold: 0.07, rootMargin: '0px 0px -40px 0px' });
+  rvEls.forEach(el => revealObs.observe(el));
+
+  // Nav
+  const nav = document.getElementById('nav');
+  window.addEventListener('scroll', () => nav.classList.toggle('stuck', scrollY > 60), { passive: true });
+
+  // Before / After slider
+  const slider = document.getElementById('baSlider');
+  const after  = document.getElementById('baAfter');
+  const divider = document.getElementById('baDivider');
+  let dragging = false;
+
+  function setSlider(x) {
+    const rect = slider.getBoundingClientRect();
+    let pct = Math.max(5, Math.min(95, ((x - rect.left) / rect.width) * 100));
+    after.style.clipPath = `inset(0 ${100 - pct}% 0 0)`;
+    divider.style.left = pct + '%';
+  }
+
+  divider.addEventListener('mousedown', e => { dragging = true; e.preventDefault(); });
+  window.addEventListener('mouseup', () => dragging = false);
+  window.addEventListener('mousemove', e => { if (dragging) setSlider(e.clientX); });
+
+  divider.addEventListener('touchstart', e => { dragging = true; e.preventDefault(); }, { passive: false });
+  window.addEventListener('touchend', () => dragging = false);
+  window.addEventListener('touchmove', e => { if (dragging) setSlider(e.touches[0].clientX); }, { passive: true });
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-q').forEach(q => {
+    q.addEventListener('click', () => {
+      const item = q.parentElement;
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(i => i.classList.remove('open'));
+      if (!isOpen) item.classList.add('open');
+    });
+  });
+
+  // Stat counter animation
+  function animateCount(el, target, duration = 1500) {
+    const start = performance.now();
+    function tick(now) {
+      const progress = Math.min((now - start) / duration, 1);
+      const eased = 1 - Math.pow(1 - progress, 3);
+      const suffix = el.querySelector('.sfx');
+      const suffixHTML = suffix ? suffix.outerHTML : '';
+      el.innerHTML = Math.floor(eased * target) + suffixHTML;
+      if (progress < 1) requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+  }
+
+  const countObs = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        const target = +e.target.dataset.target;
+        if (target) animateCount(e.target, target);
+        countObs.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.5 });
+
+  document.querySelectorAll('[data-target]').forEach(el => countObs.observe(el));
+</script>
+</body>
+</html>
